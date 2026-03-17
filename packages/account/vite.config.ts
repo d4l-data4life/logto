@@ -30,7 +30,7 @@ const experienceAliasPlugin = (): Plugin => ({
 });
 
 const buildConfig = (mode: string): UserConfig => ({
-  base: '/account',
+  base: '/idp/account',
   server: {
     port: 5004,
     hmr: {

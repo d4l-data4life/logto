@@ -32,6 +32,7 @@ export const manualChunks: Rollup.GetManualChunk = (id, { getModuleInfo }) => {
 };
 
 export const defaultConfig: UserConfig = {
+  base: '/idp/',
   resolve: {
     alias: [
       {
